@@ -20,6 +20,7 @@ Follow these rules for every code change.
 
 ## Coding conventions
 
+- Create a base.ts file for creating the fixtures in `src/fixtures/`.
 - Import test from `src/fixtures/base.ts`, never from `@playwright/test` directly
 - Use `test.describe` per feature area
 - One logical assertion group per test
