@@ -19,7 +19,7 @@ test.describe('Sharing and site actions', () => {
   });
 
   test('Cookie notice and policy @regression', async ({ page }) => {
-    await page.goto('https://paulgrandjeanphotography.com/', { waitUntil: 'networkidle' });
+    await page.goto('https://paulgrandjeanphotography.com/', { waitUntil: 'load' });
 
     await test.step('Verify cookie notice is displayed', async () => {
       const notice = page.locator('text=/Privacy & Cookies/');
@@ -35,7 +35,7 @@ test.describe('Sharing and site actions', () => {
   });
 
   test('Footer links are available @regression', async ({ page }) => {
-    await page.goto('https://paulgrandjeanphotography.com/', { waitUntil: 'networkidle' });
+    await page.goto('https://paulgrandjeanphotography.com/', { waitUntil: 'load' });
 
     await test.step('Verify WordPress footer links', async () => {
       await expect(page.getByRole('link', { name: /Blog at WordPress/ })).toBeVisible();
@@ -44,7 +44,7 @@ test.describe('Sharing and site actions', () => {
   });
 
   test('Site actions menu @regression', async ({ page }) => {
-    await page.goto('https://paulgrandjeanphotography.com/', { waitUntil: 'networkidle' });
+    await page.goto('https://paulgrandjeanphotography.com/', { waitUntil: 'load' });
     await page.getByRole('button', { name: 'Close and accept' }).click();
 
     await test.step('Open More options menu', async () => {

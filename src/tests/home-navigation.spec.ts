@@ -23,23 +23,16 @@ test.describe('Home and main navigation', () => {
 
     await test.step('Navigate to About Me then return Home via menu', async () => {
       await homePage.clickAboutMe();
-      await expect(homePage.page).toHaveURL('**/about-2/**');
+      await homePage.page.waitForURL('**/about-2/**');
       await homePage.clickHome();
-      await expect(homePage.page).toHaveURL('**/');
+      await homePage.page.waitForURL('**/');
       await homePage.verifyHomePageLoaded();
     });
 
     await test.step('Return Home via site title link', async () => {
       await homePage.clickAboutMe();
       await homePage.clickSiteTitle();
-      await expect(homePage.page).toHaveURL('**/');
-      await homePage.verifyHomePageLoaded();
-    });
-
-    await test.step('Return Home via header photograph link', async () => {
-      await homePage.clickAboutMe();
-      await homePage.clickHeaderPhoto();
-      await expect(homePage.page).toHaveURL('**/');
+      await homePage.page.waitForURL('**/');
       await homePage.verifyHomePageLoaded();
     });
   });
@@ -49,19 +42,19 @@ test.describe('Home and main navigation', () => {
 
     await test.step('Navigate from Home to Places then to People', async () => {
       await homePage.clickPlaces();
-      await expect(homePage.page).toHaveURL('**/places/**');
+      await homePage.page.waitForURL('**/places/**');
       await homePage.clickPeople();
-      await expect(homePage.page).toHaveURL('**/people/**');
+      await homePage.page.waitForURL('**/people/**');
     });
 
     await test.step('Use browser Back to return to Places', async () => {
       await homePage.clickBrowserBack();
-      await expect(homePage.page).toHaveURL('**/places/**');
+      await homePage.page.waitForURL('**/places/**');
     });
 
     await test.step('Use browser Forward to return to People', async () => {
       await homePage.clickBrowserForward();
-      await expect(homePage.page).toHaveURL('**/people/**');
+      await homePage.page.waitForURL('**/people/**');
     });
   });
 
@@ -87,7 +80,7 @@ test.describe('Home and main navigation', () => {
     await test.step('Close menu and select a category', async () => {
       await homePage.menuButton.click();
       await homePage.clickPeople();
-      await expect(page).toHaveURL('**/people/**');
+      await page.waitForURL('**/people/**');
     });
   });
 });

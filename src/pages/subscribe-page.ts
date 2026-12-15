@@ -10,9 +10,9 @@ export class SubscribePage extends BasePage {
 
   constructor(page: Page) {
     super(page);
-    this.nameField = page.getByLabel('Name');
-    this.emailField = page.getByLabel('Email');
-    this.commentField = page.getByLabel('Comment');
+    this.nameField = page.locator('input[name="g205-name"]');
+    this.emailField = page.locator('input[name="g205-email"]');
+    this.commentField = page.locator('textarea[name="g205-comment"]');
     this.submitButton = page.getByRole('button', { name: 'Submit' });
     this.subscribeHeading = page.getByRole('heading', { level: 1, name: 'Subscribe' });
   }
@@ -26,7 +26,7 @@ export class SubscribePage extends BasePage {
   }
 
   async expectURLPath() {
-    await this.expectURLContains('/contact-me/');
+    await this.page.waitForURL('**/contact-me/');
   }
 
   async fillForm(name: string, email: string, comment: string) {

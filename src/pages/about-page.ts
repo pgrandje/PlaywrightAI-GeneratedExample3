@@ -13,7 +13,7 @@ export class AboutPage extends BasePage {
 
   async expectAboutPageLoaded() {
     await expect(this.aboutHeading).toBeVisible();
-    await this.expectURLContains('/about-2/');
+    await this.page.waitForURL('**/about-2/**');
   }
 
   async verifyPhotoLoaded() {

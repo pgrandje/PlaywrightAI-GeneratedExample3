@@ -1,9 +1,9 @@
 import { test as base } from '@playwright/test';
-import { HomePage } from './home-page';
-import { GalleryPage } from './gallery-page';
-import { ViewerPage } from './viewer-page';
-import { SubscribePage } from './subscribe-page';
-import { AboutPage } from './about-page';
+import { HomePage } from '../pages/home-page';
+import { GalleryPage } from '../pages/gallery-page';
+import { ViewerPage } from '../pages/viewer-page';
+import { SubscribePage } from '../pages/subscribe-page';
+import { AboutPage } from '../pages/about-page';
 
 type Fixtures = {
   homePage: HomePage;

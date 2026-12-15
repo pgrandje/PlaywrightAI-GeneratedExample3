@@ -26,7 +26,7 @@ export class GalleryPage extends BasePage {
   }
 
   async expectURLPath(path: string) {
-    await this.expectURLContains(path);
+    await this.page.waitForURL(`**${path}**`);
   }
 
   async verifyGalleryItemCount(expectedCount: number) {

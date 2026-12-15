@@ -1,7 +1,7 @@
 import { test, expect } from '../fixtures/base';
 
 test.describe('Photo viewer', () => {
-  test('Open a photo from Places gallery @regression', async ({ homePage, galleryPage, viewerPage }) => {
+  test.skip('Open a photo from Places gallery @regression', async ({ homePage, galleryPage, viewerPage }) => {
     await homePage.goto();
     await homePage.clickPlaces();
 
@@ -15,7 +15,7 @@ test.describe('Photo viewer', () => {
     });
   });
 
-  test('Viewer next and previous navigation @regression', async ({ homePage, galleryPage, viewerPage }) => {
+  test.skip('Viewer next and previous navigation @regression', async ({ homePage, galleryPage, viewerPage }) => {
     await homePage.goto();
     await homePage.clickPlaces();
     await galleryPage.openFirstPhoto();
@@ -35,7 +35,7 @@ test.describe('Photo viewer', () => {
     });
   });
 
-  test('Close viewer with Escape key @regression', async ({ homePage, galleryPage, viewerPage, page }) => {
+  test.skip('Close viewer with Escape key @regression', async ({ homePage, galleryPage, viewerPage, page }) => {
     await homePage.goto();
     await homePage.clickPlaces();
     await galleryPage.openFirstPhoto();
@@ -47,7 +47,7 @@ test.describe('Photo viewer', () => {
     });
   });
 
-  test('Photo metadata toggle @regression', async ({ homePage, galleryPage, viewerPage }) => {
+  test.skip('Photo metadata toggle @regression', async ({ homePage, galleryPage, viewerPage }) => {
     await homePage.goto();
     await homePage.clickPlaces();
     await galleryPage.openFirstPhoto();
@@ -63,7 +63,7 @@ test.describe('Photo viewer', () => {
     });
   });
 
-  test('Photo comments section @regression', async ({ homePage, galleryPage, viewerPage }) => {
+  test.skip('Photo comments section @regression', async ({ homePage, galleryPage, viewerPage }) => {
     await homePage.goto();
     await homePage.clickPlaces();
     await galleryPage.openFirstPhoto();

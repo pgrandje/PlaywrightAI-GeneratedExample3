@@ -6,7 +6,7 @@ test.describe('Category galleries', () => {
 
     await test.step('Select Places from main menu', async () => {
       await homePage.clickPlaces();
-      await galleryPage.expectURLPath('/places/');
+      await page.waitForURL('**/places/**');
       await galleryPage.expectGalleryHeading('Places');
     });
 
@@ -24,7 +24,7 @@ test.describe('Category galleries', () => {
 
     await test.step('Select People from main menu', async () => {
       await homePage.clickPeople();
-      await galleryPage.expectURLPath('/people/');
+      await page.waitForURL('**/people/**');
       await galleryPage.expectGalleryHeading('People');
     });
 
@@ -42,7 +42,7 @@ test.describe('Category galleries', () => {
 
     await test.step('Select Nature from main menu', async () => {
       await homePage.clickNature();
-      await galleryPage.expectURLPath('/nature/');
+      await page.waitForURL('**/nature/**');
       await galleryPage.expectGalleryHeading('Nature');
     });
 
@@ -60,7 +60,7 @@ test.describe('Category galleries', () => {
 
     await test.step('Select Things from main menu', async () => {
       await homePage.clickThings();
-      await galleryPage.expectURLPath('/things/');
+      await page.waitForURL('**/things/**');
       await galleryPage.expectGalleryHeading('Things');
     });
 
