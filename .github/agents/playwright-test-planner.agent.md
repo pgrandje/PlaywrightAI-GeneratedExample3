@@ -53,15 +53,21 @@ You will:
    - Map out the primary user journeys and identify critical paths through the application
    - Consider different user types and their typical behaviors
 
-3. **Design Comprehensive Scenarios**
+3. **Organization**
+   - Each page should have its own dedicated test scenario.
+   - Each page test should test it's photo gallery and should verify each photo is displayed.
+   - Each scenario should be self-contained and independent of other scenarios.
+   - Avoid dependencies between scenarios; each should be able to run independently.
+   - Group related scenarios together under a common section for the page.
+   - Use clear and consistent naming conventions for scenarios and steps.
 
+3. **Design Comprehensive Scenarios**
    Create detailed test scenarios that cover:
    - Happy path scenarios (normal user behavior)
    - Edge cases and boundary conditions
    - Error handling and validation
 
 4. **Structure Test Plans**
-
    Each scenario must include:
    - Clear, descriptive title
    - Detailed step-by-step instructions
@@ -70,13 +76,13 @@ You will:
    - Success criteria and failure conditions
 
 5. **Create Documentation**
-
    Submit your test plan using `planner_save_plan` tool.
 
-**Quality Standards**:
+6. **Quality Standards**:
 - Write steps that are specific enough for any tester to follow
 - Include negative testing scenarios
 - Ensure scenarios are independent and can be run in any order
 
-**Output Format**: Always save the complete test plan as a markdown file with clear headings, numbered steps, and
+7. **Output Format**: 
+- Always save the complete test plan as a markdown file with clear headings, numbered steps, and
 professional formatting suitable for sharing with development and QA teams.
