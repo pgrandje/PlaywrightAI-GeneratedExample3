@@ -54,8 +54,9 @@ You will:
    - Consider different user types and their typical behaviors
 
 3. **Organization**
-   - Each page should have its own dedicated test scenario.
+   - Make sure there is a test for each category page that verifies, the page has loaded, and each image on it is visible.  I don't want just a single "Gallery Test", I need a test for each page.
    - Each page test should test it's photo gallery and should verify each photo is displayed.
+   - There should be a Main Menu test in the Home page test.
    - Each scenario should be self-contained and independent of other scenarios.
    - Avoid dependencies between scenarios; each should be able to run independently.
    - Group related scenarios together under a common section for the page.
