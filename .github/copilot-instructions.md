@@ -63,6 +63,8 @@ test.describe('Login', () => {
 - You may create `src/pages/` and add page objects there when a test needs reusable page-level actions or locators.
 - Register page objects as fixtures in `src/fixtures/base.ts`.
 - Keep fixture and page-object changes focused on the requested tests; do not add unrelated infrastructure.
+- Verify-methods should be at the bottom of the page object and action methods such as 'clickOn', 'submitForm', 'fillInForm' or any other user actions should be above them towards the top.   Any helper or utility methods specific to only that page should be at the bottom and defined as 'private' and clearly labeled as a utlity in the method name.
+- Avoid duplicated code as much as possible; extract common functionality into page objects or helper methods, utility functions, or shared fixture or base class methods.
 
 ## When adding a new test
 - Keep test spec files directly inside `src/tests/` and use descriptive kebab-case names.
