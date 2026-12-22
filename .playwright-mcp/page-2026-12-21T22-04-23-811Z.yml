@@ -1,0 +1,113 @@
+- generic [active] [ref=f176e1]:
+  - generic [ref=f176e2]:
+    - banner [ref=f176e4]:
+      - generic [ref=f176e5]:
+        - link [ref=f176e6] [cursor=pointer]:
+          - /url: https://paulgrandjeanphotography.com/
+          - img "Candle in a German Pub, Jonsdorf, Germany" [ref=f176e7]
+        - heading [level=1] [ref=f176e8]:
+          - link "Paul Grandjean Photography" [ref=f176e9] [cursor=pointer]:
+            - /url: https://paulgrandjeanphotography.com/
+        - heading "Travel, Nature, and Still Life Photography" [level=2] [ref=f176e10]
+      - navigation [ref=f176e11]:
+        - heading "Menu" [level=1] [ref=f176e12]
+        - link "Skip to content" [ref=f176e14] [cursor=pointer]:
+          - /url: "#content"
+        - list [ref=f176e16]:
+          - listitem [ref=f176e17]:
+            - link "Home" [ref=f176e18] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/
+          - listitem [ref=f176e19]:
+            - link "Places" [ref=f176e20] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/places/
+          - listitem [ref=f176e21]:
+            - link "People" [ref=f176e22] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/people/
+          - listitem [ref=f176e23]:
+            - link "Nature" [ref=f176e24] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/nature/
+          - listitem [ref=f176e25]:
+            - link "Things" [ref=f176e26] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/things/
+          - listitem [ref=f176e27]:
+            - link "Subscribe" [ref=f176e28] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/contact-me/
+          - listitem [ref=f176e29]:
+            - link "About Me" [ref=f176e30] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/about-2/
+    - main [ref=f176e33]:
+      - article [ref=f176e35]:
+        - heading "Things" [level=1] [ref=f176e37]
+        - generic [ref=f176e38]:
+          - generic [ref=f176e39]:
+            - button "Open image in full-screen." [ref=f176e40]:
+              - term [ref=f176e41]:
+                - link [ref=f176e42] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_2782/
+                  - img "Lemons, Cinque Terre, Italy" [ref=f176e43]
+              - definition [ref=f176e44]: Lemons, Cinque Terre, Italy
+            - button "Open image in full-screen." [ref=f176e45]:
+              - term [ref=f176e46]:
+                - link [ref=f176e47] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_5902/
+                  - img "Accordion in a Cafe Window, Lake Bled, Slovenia" [ref=f176e48]
+              - definition [ref=f176e49]: Accordion in a Cafe Window, Lake Bled, Slovenia
+            - button "Open image in full-screen." [ref=f176e50]:
+              - term [ref=f176e51]:
+                - link [ref=f176e52] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_2150/
+                  - img "Tea Served, Prahatice, Czech Republic" [ref=f176e53]
+              - definition [ref=f176e54]: Tea Served, Prahatice, Czech Republic
+            - button "Open image in full-screen." [ref=f176e55]:
+              - term [ref=f176e56]:
+                - link [ref=f176e57] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_5103/
+                  - img "Espresso on an Old Table, Mělnik, Czech Republic" [ref=f176e58]
+              - definition [ref=f176e59]: Espresso on an Old Table, Mělnik, Czech Republic
+            - button "Open image in full-screen." [ref=f176e60]:
+              - term [ref=f176e61]:
+                - link [ref=f176e62] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_4597/
+                  - img "Candle in a German Pub, Jonsdorf, Germany" [ref=f176e63]
+              - definition [ref=f176e64]: Candle in a German Pub, Jonsdorf, Germany
+            - button "Open image in full-screen." [ref=f176e65]:
+              - term [ref=f176e66]:
+                - link [ref=f176e67] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_3447/
+                  - img "Ashtray and Sugar, Prague, Czech Republic" [ref=f176e68]
+              - definition [ref=f176e69]: Ashtray and Sugar, Prague, Czech Republic
+          - paragraph [ref=f176e70]
+          - paragraph [ref=f176e73]:
+            - link "Subscribe for Updates on New Photos" [ref=f176e74] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/contact-me/
+          - generic [ref=f176e77]:
+            - heading "Share with your friends" [level=3] [ref=f176e78]
+            - list [ref=f176e80]:
+              - listitem [ref=f176e81]:
+                - link "Share on Facebook (Opens in new window)" [ref=f176e82] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/things/?share=facebook&nb=1
+                  - text:  Facebook
+              - listitem [ref=f176e83]:
+                - link "Share on X (Opens in new window)" [ref=f176e84] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/things/?share=twitter&nb=1
+                  - text:  X
+              - listitem [ref=f176e85]:
+                - link "Share on LinkedIn (Opens in new window)" [ref=f176e86] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/things/?share=linkedin&nb=1
+                  - text:  LinkedIn
+              - listitem [ref=f176e87]:
+                - link "Email a link to a friend (Opens in new window)" [ref=f176e88] [cursor=pointer]:
+                  - /url: mailto:?subject=%5BShared%20Post%5D%20Things&body=https%3A%2F%2Fpaulgrandjeanphotography.com%2Fthings%2F&share=email&nb=1
+                  - text:  Email
+              - listitem
+    - contentinfo [ref=f176e90]:
+      - generic [ref=f176e91]:
+        - link "Blog at WordPress.com." [ref=f176e92] [cursor=pointer]:
+          - /url: https://wordpress.com/?ref=footer_blog
+        - link "Do Not Sell or Share My Personal Information" [ref=f176e93] [cursor=pointer]:
+          - /url: https://wordpress.com/advertising-program-optout/
+  - region "Site actions" [ref=f176e94]:
+    - list [ref=f176e96]:
+      - listitem [ref=f176e97]:
+        - button "More options" [ref=f176e98] [cursor=pointer]
+  - generic [ref=f176e102] [cursor=pointer]

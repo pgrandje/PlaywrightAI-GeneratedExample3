@@ -1,0 +1,12 @@
+[      80ms] [LOG] JQMIGRATE: Migrate is installed, version 3.6.0 @ https://paulgrandjeanphotography.com/_static/??-eJyFjcEOwiAQRH/I7abaqD0Yv6UFglBYkAVr/14abWK8eJpJ5s0MzhFEoKwoo2VMLkNM4bk0lndYM0PCFal4De29qLR8pPGG/kLgjU5DVt/w9ja6oCG6og0xziHJQTIINzC/h4SP+NivAhQItIzpdyLflK9wLCOykWoyYlqbm6/41V/aU9+du+Oh7e0LTl1W/Q==:203
+[     665ms] [LOG] %craven%c Raven v1.25.2-sydwjj background-color:#000;margin-left:1px;padding:1px 3px;font-size:0.75em;color:#ffffff; font-size:0.9em; @ https://raven-static.aditude.io/prod/1.25.2-sydwjj/raven.js:1
+[    2541ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://usersync.gumgum.com/usersync?b=lpm&i=f8ca6e57-4752-417f-bdb4-c04bafe141b6&gpp_sid=null&gdpr_consent=null&gpp=null&gdpr=null:0
+[    2549ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[    2541ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://usersync.gumgum.com/usersync?b=lpm&i=f8ca6e57-4752-417f-bdb4-c04bafe141b6&gpp_sid=null&gdpr_consent=null&gpp=null&gdpr=null:0
+[    2549ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[    2549ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[    5224ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[    2549ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[    5224ms] [ERROR] Failed to load resource: the server responded with a status of 424 (Failed Dependency) @ https://t.adx.opera.com/pub/sync?pubid=pub10101531197440&gdpr=1&gdpr_consent=:0
+[    7012ms] [ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ https://sync.adkernel.com/user-sync?dsp=54&t=image&uid=[UID]:0
+[    8838ms] [ERROR] Failed to load resource: net::ERR_TOO_MANY_REDIRECTS @ https://ad.360yield.com/server_match?partner_id=2860&gdpr=&gdpr_consent=&r=https%3A%2F%2Fcs.krushmedia.com%2F036dfe8e6e2a123dbc2374efa056c9a9.gif%3Fpuid%3D%7BPUB_USER_ID%7D:0

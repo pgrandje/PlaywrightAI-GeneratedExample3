@@ -1,0 +1,37 @@
+[     275ms] [LOG] JQMIGRATE: Migrate is installed, version 3.6.0 @ https://paulgrandjeanphotography.com/_static/??-eJyFjcEOwiAQRH/I7abaqD0Yv6UFglBYkAVr/14abWK8eJpJ5s0MzhFEoKwoo2VMLkNM4bk0lndYM0PCFal4De29qLR8pPGG/kLgjU5DVt/w9ja6oCG6og0xziHJQTIINzC/h4SP+NivAhQItIzpdyLflK9wLCOykWoyYlqbm6/41V/aU9+du+Oh7e0LTl1W/Q==:203
+[     507ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://geo.aditude.io/default:0
+[     511ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://af.pubmine.com/?api_version=2:0
+[     511ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://af.pubmine.com/?api_version=2:0
+[     640ms] [LOG] %craven%c Raven v1.25.2-sydwjj background-color:#000;margin-left:1px;padding:1px 3px;font-size:0.75em;color:#ffffff; font-size:0.9em; @ https://raven-static.aditude.io/prod/1.25.2-sydwjj/raven.js:1
+[     645ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://geo.aditude.io/raven:0
+[     648ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://geo.aditude.io/raven:0
+[     653ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://raven-edge.aditude.io/api/v1/ravenconfig?ppid=wordpress-main-Uv94n:0
+[     812ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://geo.aditude.io/default:0
+[    1002ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://securepubads.g.doubleclick.net/pagead/ppub_config?ippd=paulgrandjeanphotography.com:0
+[    1033ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://geo.aditude.io/default:0
+[    1338ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://geo.aditude.io/default:0
+[    1418ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://geo.aditude.io/default:0
+[    1418ms] [ERROR] %cCW display: inline-block; color: #fff; font-size: 9px; background: #61B321; padding: 1px 4px; border-radius: 0; margin-right: 1px; TypeError: Failed to fetch
+    at https://dn0qt3r0xannq.cloudfront.net/wordpress-2Pvwql52OT/wordpress-longform/prebid-load.js:2:16107
+    at https://dn0qt3r0xannq.cloudfront.net/wordpress-2Pvwql52OT/wordpress-longform/prebid-load.js:2:4647
+    at new t (https://dn0qt3r0xannq.cloudfront.net/wordpress-2Pvwql52OT/wordpress-longform/prebid-load.js:2:4707)
+    at K (https://dn0qt3r0xannq.cloudfront.net/wordpress-2Pvwql52OT/wordpress-longform/prebid-load.js:2:16032)
+    at Q._fetch (https://dn0qt3r0xannq.cloudfront.net/wordpress-2Pvwql52OT/wordpress-longform/prebid-load.js:2:21690)
+    at o (https://dn0qt3r0xannq.cloudfront.net/wordpress-2Pvwql52OT/wordpress-longform/prebid-load.js:2:16751)
+    at async Q._retry (https://dn0qt3r0xannq.cloudfront.net/wordpress-2Pvwql52OT/wordpress-longform/prebid-load.js:2:21052)
+    at async i.<computed> [as json] (https://dn0qt3r0xannq.cloudfront.net/wordpress-2Pvwql52OT/wordpress-longform/prebid-load.js:2:17641)
+    at async ev (https://dn0qt3r0xannq.cloudfront.net/wordpress-2Pvwql52OT/wordpress-longform/prebid-load.js:2:24187)
+    at async e_ (https://dn0qt3r0xannq.cloudfront.net/wordpress-2Pvwql52OT/wordpress-longform/prebid-load.js:2:24570) @ https://dn0qt3r0xannq.cloudfront.net/wordpress-2Pvwql52OT/wordpress-longform/prebid-load.js:1
+[    1946ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://geo.aditude.io/default:0
+[    1946ms] [ERROR] %cCW display: inline-block; color: #fff; font-size: 9px; background: #61B321; padding: 1px 4px; border-radius: 0; margin-right: 1px; TypeError: Failed to fetch
+    at https://dn0qt3r0xannq.cloudfront.net/wordpress-2Pvwql52OT/wordpress-longform/prebid-wrapper.js:700:39753
+    at https://dn0qt3r0xannq.cloudfront.net/wordpress-2Pvwql52OT/wordpress-longform/prebid-wrapper.js:700:183873
+    at new t (https://dn0qt3r0xannq.cloudfront.net/wordpress-2Pvwql52OT/wordpress-longform/prebid-wrapper.js:700:183933)
+    at o (https://dn0qt3r0xannq.cloudfront.net/wordpress-2Pvwql52OT/wordpress-longform/prebid-wrapper.js:700:39676)
+    at f._fetch (https://dn0qt3r0xannq.cloudfront.net/wordpress-2Pvwql52OT/wordpress-longform/prebid-wrapper.js:2:59260)
+    at n (https://dn0qt3r0xannq.cloudfront.net/wordpress-2Pvwql52OT/wordpress-longform/prebid-wrapper.js:2:54242)
+    at async f._retry (https://dn0qt3r0xannq.cloudfront.net/wordpress-2Pvwql52OT/wordpress-longform/prebid-wrapper.js:2:58606)
+    at async a.<computed> [as json] (https://dn0qt3r0xannq.cloudfront.net/wordpress-2Pvwql52OT/wordpress-longform/prebid-wrapper.js:2:55146)
+    at async C (https://dn0qt3r0xannq.cloudfront.net/wordpress-2Pvwql52OT/wordpress-longform/prebid-wrapper.js:700:6387)
+    at async l (https://dn0qt3r0xannq.cloudfront.net/wordpress-2Pvwql52OT/wordpress-longform/prebid-wrapper.js:2:6409) @ https://dn0qt3r0xannq.cloudfront.net/wordpress-2Pvwql52OT/wordpress-longform/prebid-wrapper.js:1
+[    2032ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://c.amazon-adsystem.com/bao-csm/aps-comm/aps_csm.js:0

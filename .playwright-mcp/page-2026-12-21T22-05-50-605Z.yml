@@ -1,0 +1,66 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - link [ref=e6] [cursor=pointer]:
+          - /url: https://paulgrandjeanphotography.com/
+          - img "Candle in a German Pub, Jonsdorf, Germany" [ref=e7]
+        - heading [level=1] [ref=e8]:
+          - link "Paul Grandjean Photography" [ref=e9] [cursor=pointer]:
+            - /url: https://paulgrandjeanphotography.com/
+        - heading "Travel, Nature, and Still Life Photography" [level=2] [ref=e10]
+      - navigation [ref=e11]:
+        - heading "Menu" [level=1] [ref=e12] [cursor=pointer]
+        - link "Skip to content" [ref=e14] [cursor=pointer]:
+          - /url: "#content"
+    - main [ref=e17]:
+      - article [ref=e19]:
+        - heading "Home" [level=1] [ref=e21]
+        - generic [ref=e22]:
+          - generic [ref=e23]:
+            - generic [ref=e24]:
+              - button "Open image in full-screen." [ref=e26]:
+                - link [ref=e27] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/nature/20090918-img_7424/#main
+                  - img "Stormy Matterhorn" [ref=e28]
+              - generic [ref=e29]:
+                - button "Open image in full-screen." [ref=e30]:
+                  - link [ref=e31] [cursor=pointer]:
+                    - /url: https://paulgrandjeanphotography.com/nature/img_2301/#main
+                    - img "Red Fox, Teton National Park, Wyoming" [ref=e32]
+                - button "Open image in full-screen." [ref=e33]:
+                  - link [ref=e34] [cursor=pointer]:
+                    - /url: https://paulgrandjeanphotography.com/mother-daughter-meyrick-park/
+                    - img "Mother and Daughter on a Morning Walk, Bournemouth, England" [ref=e35]
+            - generic [ref=e36]:
+              - button "Open image in full-screen." [ref=e38]:
+                - link [ref=e39] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/20080523-img_2802/
+                  - img "The Fishing Boats of Riomaggiore, Cinque Terre, Italy" [ref=e40]
+              - button "Open image in full-screen." [ref=e42]:
+                - link [ref=e43] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_5902/
+                  - img "Accordion in a Cafe Window, Lake Bled, Slovenia" [ref=e44]
+            - button "Open image in full-screen." [ref=e47]:
+              - link [ref=e48] [cursor=pointer]:
+                - /url: https://paulgrandjeanphotography.com/nature/20090503-img_5324/#main
+                - img "Green Pool Waterfall, Plitvice Lakes National Park, Croatia" [ref=e49]
+          - paragraph [ref=e50]:
+            - link "Subscribe for Updates on New Photos" [ref=e51] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/contact-me/
+    - contentinfo [ref=e53]:
+      - generic [ref=e54]:
+        - link "Blog at WordPress.com." [ref=e55] [cursor=pointer]:
+          - /url: https://wordpress.com/?ref=footer_blog
+        - link "Do Not Sell or Share My Personal Information" [ref=e56] [cursor=pointer]:
+          - /url: https://wordpress.com/advertising-program-optout/
+  - region "Site actions" [ref=e57]:
+    - list [ref=e59]:
+      - listitem [ref=e60]:
+        - button "More options" [ref=e61] [cursor=pointer]
+  - generic [ref=e66]:
+    - button "Close and accept" [ref=e67] [cursor=pointer]
+    - text: "Privacy & Cookies: This site uses cookies. By continuing to use this website, you agree to their use. To find out more, including how to control cookies, see here:"
+    - link "Cookie Policy" [ref=e68]:
+      - /url: https://automattic.com/cookies/
+  - generic [ref=e70] [cursor=pointer]

@@ -1,0 +1,65 @@
+{
+  "baseUrl": "https://paulgrandjeanphotography.com/",
+  "home": {
+    "title": "Paul Grandjean Photography | Travel, Nature, and Still Life Photography",
+    "featuredPhotoCount": 6,
+    "firstFeaturedPhotoName": "Stormy Matterhorn",
+    "firstFeaturedPhotoCaption": "Stormy Matterhorn, Zermatt, Switzerland",
+    "firstFeaturedPhotoFile": "20090918-img_7424.jpg",
+    "firstFeaturedPhotoPosition": "1 / 6",
+    "subscribePath": "/contact-me/"
+  },
+  "places": {
+    "path": "/places/",
+    "photoCount": 15,
+    "firstPhotoCaption": "Fishing Boats of Riomaggiore, Cinque Terre, Italy",
+    "firstPhotoFile": "20080523-img_2802.jpg",
+    "firstPhotoPosition": "1 / 15",
+    "firstPhotoComment": "Testing the comments box.",
+    "secondPhotoCaption": "Spiš Castle, Slovakia",
+    "secondPhotoFile": "20091228-img_7729.jpg",
+    "secondPhotoPosition": "2 / 15"
+  },
+  "people": {
+    "path": "/people/",
+    "photoCount": 8,
+    "firstPhotoCaption": "Conversation at the Castle Cafe, Prague",
+    "firstPhotoFile": "img_6546.jpg",
+    "firstPhotoPosition": "1 / 8"
+  },
+  "nature": {
+    "path": "/nature/",
+    "photoCount": 19,
+    "firstPhotoCaption": "Summer Lightning and the Great Salt Lake, Antelope Island, Utah",
+    "firstPhotoFile": "img_0214.jpg",
+    "firstPhotoPosition": "1 / 19"
+  },
+  "things": {
+    "path": "/things/",
+    "photoCount": 6,
+    "firstPhotoCaption": "Lemons, Cinque Terre, Italy",
+    "firstPhotoFile": "img_2782.jpg",
+    "firstPhotoPosition": "1 / 6"
+  },
+  "about": {
+    "path": "/about-2/"
+  },
+  "subscribe": {
+    "mailingListDescription": "Sign up for the mailing list if you’d like to hear about new photos when I upload them.",
+    "testForm": {
+      "name": "Test User",
+      "email": "test@example.com",
+      "comment": "Automated test; do not submit."
+    },
+    "invalidEmail": "not-an-email"
+  },
+  "navigation": [
+    { "name": "Home", "path": "/", "heading": "Home" },
+    { "name": "Places", "path": "/places/", "heading": "Places" },
+    { "name": "People", "path": "/people/", "heading": "People" },
+    { "name": "Nature", "path": "/nature/", "heading": "Nature" },
+    { "name": "Things", "path": "/things/", "heading": "Things" },
+    { "name": "Subscribe", "path": "/contact-me/", "heading": "Subscribe" },
+    { "name": "About Me", "path": "/about-2/", "heading": "About Me" }
+  ]
+}

@@ -1,0 +1,126 @@
+- generic [active] [ref=f130e1]:
+  - generic [ref=f130e2]:
+    - banner [ref=f130e4]:
+      - generic [ref=f130e5]:
+        - link [ref=f130e6] [cursor=pointer]:
+          - /url: https://paulgrandjeanphotography.com/
+          - img "Candle in a German Pub, Jonsdorf, Germany" [ref=f130e7]
+        - heading [level=1] [ref=f130e8]:
+          - link "Paul Grandjean Photography" [ref=f130e9] [cursor=pointer]:
+            - /url: https://paulgrandjeanphotography.com/
+        - heading "Travel, Nature, and Still Life Photography" [level=2] [ref=f130e10]
+      - navigation [ref=f130e11]:
+        - heading "Menu" [level=1] [ref=f130e12]
+        - link "Skip to content" [ref=f130e14] [cursor=pointer]:
+          - /url: "#content"
+        - list [ref=f130e16]:
+          - listitem [ref=f130e17]:
+            - link "Home" [ref=f130e18] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/
+          - listitem [ref=f130e19]:
+            - link "Places" [ref=f130e20] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/places/
+          - listitem [ref=f130e21]:
+            - link "People" [ref=f130e22] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/people/
+          - listitem [ref=f130e23]:
+            - link "Nature" [ref=f130e24] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/nature/
+          - listitem [ref=f130e25]:
+            - link "Things" [ref=f130e26] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/things/
+          - listitem [ref=f130e27]:
+            - link "Subscribe" [ref=f130e28] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/contact-me/
+          - listitem [ref=f130e29]:
+            - link "About Me" [ref=f130e30] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/about-2/
+    - main [ref=f130e33]:
+      - article [ref=f130e35]:
+        - heading "People" [level=1] [ref=f130e37]
+        - generic [ref=f130e38]:
+          - paragraph [ref=f130e39]
+          - generic:
+            - button "Open image in full-screen." [ref=f130e40]:
+              - term [ref=f130e41]:
+                - link [ref=f130e42] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_6546/
+                  - img "Conversation at the Castle Cafe, Prague" [ref=f130e43]
+              - definition [ref=f130e44]: Conversation at the Castle Cafe, Prague
+            - button "Open image in full-screen." [ref=f130e45]:
+              - term [ref=f130e46]:
+                - link [ref=f130e47] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_6410/
+                  - img "Beggar Woman and Tourists, Budapest, Hungary" [ref=f130e48]
+              - definition [ref=f130e49]: Tourists and a Beggar Woman, Budapest, Hungary
+            - button "Open image in full-screen." [ref=f130e50]:
+              - term [ref=f130e51]:
+                - link [ref=f130e52] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_9385/
+                  - img "Color Festival, American Fork, Utah" [ref=f130e53]
+              - definition [ref=f130e54]: Color Festival, American Fork, Utah
+            - button "Open image in full-screen." [ref=f130e55]:
+              - term [ref=f130e56]:
+                - link [ref=f130e57] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_1956/
+                  - img "Sharing a Walk, Vienna" [ref=f130e58]
+              - definition [ref=f130e59]: Sharing a Walk, Vienna
+            - button "Open image in full-screen." [ref=f130e60]:
+              - term [ref=f130e61]:
+                - link [ref=f130e62] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/mother-daughter-meyrick-park/
+                  - img "Mother and Daughter on a Morning Walk, Bournemouth, England" [ref=f130e63]
+              - definition [ref=f130e64]: Mother and Daughter Morning Walk, Bournemouth, England
+            - button "Open image in full-screen." [ref=f130e65]:
+              - term [ref=f130e66]:
+                - link [ref=f130e67] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_2811/
+                  - img "Fishermen of Riomaggiore, Cinque Terre, Italy" [ref=f130e68]
+              - definition [ref=f130e69]: Fishermen of Riomaggiore, Cinque Terre, Italy
+            - button "Open image in full-screen." [ref=f130e70]:
+              - term [ref=f130e71]:
+                - link [ref=f130e72] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_2044-bw/
+                  - img "Charles Bridge Early Morning Street Scene, Prague" [ref=f130e73]
+              - definition [ref=f130e74]: Charles Bridge Morning, Prague, Czech Republic
+            - button "Open image in full-screen." [ref=f130e75]:
+              - term [ref=f130e76]:
+                - link [ref=f130e77] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_5852/
+                  - img "Celebrating with a Flare" [ref=f130e78]
+              - definition [ref=f130e79]: Celebrating with Flare, Rijeka, Croatia
+          - paragraph [ref=f130e80]
+          - paragraph [ref=f130e83]:
+            - link "Subscribe for Updates on New Photos" [ref=f130e84] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/contact-me/
+          - generic [ref=f130e87]:
+            - heading "Share with your friends" [level=3] [ref=f130e88]
+            - list [ref=f130e90]:
+              - listitem [ref=f130e91]:
+                - link "Share on Facebook (Opens in new window)" [ref=f130e92] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/people/?share=facebook&nb=1
+                  - text:  Facebook
+              - listitem [ref=f130e93]:
+                - link "Share on X (Opens in new window)" [ref=f130e94] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/people/?share=twitter&nb=1
+                  - text:  X
+              - listitem [ref=f130e95]:
+                - link "Share on LinkedIn (Opens in new window)" [ref=f130e96] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/people/?share=linkedin&nb=1
+                  - text:  LinkedIn
+              - listitem [ref=f130e97]:
+                - link "Email a link to a friend (Opens in new window)" [ref=f130e98] [cursor=pointer]:
+                  - /url: mailto:?subject=%5BShared%20Post%5D%20People&body=https%3A%2F%2Fpaulgrandjeanphotography.com%2Fpeople%2F&share=email&nb=1
+                  - text:  Email
+              - listitem
+    - contentinfo [ref=f130e100]:
+      - generic [ref=f130e101]:
+        - link "Blog at WordPress.com." [ref=f130e102] [cursor=pointer]:
+          - /url: https://wordpress.com/?ref=footer_blog
+        - link "Do Not Sell or Share My Personal Information" [ref=f130e103] [cursor=pointer]:
+          - /url: https://wordpress.com/advertising-program-optout/
+  - region "Site actions" [ref=f130e104]:
+    - list [ref=f130e106]:
+      - listitem [ref=f130e107]:
+        - button "More options" [ref=f130e108] [cursor=pointer]
+  - generic [ref=f130e112] [cursor=pointer]

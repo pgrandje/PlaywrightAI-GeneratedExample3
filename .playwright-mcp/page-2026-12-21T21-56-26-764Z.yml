@@ -1,0 +1,195 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - link [ref=e6] [cursor=pointer]:
+          - /url: https://paulgrandjeanphotography.com/
+          - img "Candle in a German Pub, Jonsdorf, Germany" [ref=e7]
+        - heading [level=1] [ref=e8]:
+          - link "Paul Grandjean Photography" [ref=e9] [cursor=pointer]:
+            - /url: https://paulgrandjeanphotography.com/
+        - heading "Travel, Nature, and Still Life Photography" [level=2] [ref=e10]
+      - navigation [ref=e11]:
+        - heading "Menu" [level=1] [ref=e12]
+        - link "Skip to content" [ref=e14] [cursor=pointer]:
+          - /url: "#content"
+        - list [ref=e16]:
+          - listitem [ref=e17]:
+            - link "Home" [ref=e18] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/
+          - listitem [ref=e19]:
+            - link "Places" [ref=e20] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/places/
+          - listitem [ref=e21]:
+            - link "People" [ref=e22] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/people/
+          - listitem [ref=e23]:
+            - link "Nature" [ref=e24] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/nature/
+          - listitem [ref=e25]:
+            - link "Things" [ref=e26] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/things/
+          - listitem [ref=e27]:
+            - link "Subscribe" [ref=e28] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/contact-me/
+          - listitem [ref=e29]:
+            - link "About Me" [ref=e30] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/about-2/
+    - main [ref=e33]:
+      - article [ref=e35]:
+        - heading "Places" [level=1] [ref=e37]
+        - generic [ref=e38]:
+          - paragraph [ref=e39]: Click to view individually
+          - generic [ref=e40]:
+            - button "Open image in full-screen." [ref=e41]:
+              - term [ref=e42]:
+                - link [ref=e43] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/20080523-img_2802/
+                  - img "The Fishing Boats of Riomaggiore, Cinque Terre, Italy" [ref=e44]
+              - definition [ref=e45]: Fishing Boats of Riomaggiore, Cinque Terre, Italy
+            - button "Open image in full-screen." [ref=e46]:
+              - term [ref=e47]:
+                - link [ref=e48] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/places/20091228-img_7729/#main
+                  - img "Spiš Castle, Slovakia" [ref=e49]
+              - definition [ref=e50]: Spiš Castle, Slovakia
+            - button "Open image in full-screen." [ref=e51]:
+              - term [ref=e52]:
+                - link [ref=e53] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_0816/
+                  - img "Bike in Ljubljana Street, Ljubljana, Slovenia" [ref=e54]
+              - definition [ref=e55]: Bike in Ljubljana Street, Ljubljana, Slovenia
+            - button "Open image in full-screen." [ref=e56]:
+              - term [ref=e57]:
+                - link [ref=e58] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_0908/
+                  - img "Piran Alley, Piran, Slovenia" [ref=e59]
+              - definition [ref=e60]: Piran Alley, Piran, Slovenia
+            - button "Open image in full-screen." [ref=e61]:
+              - term [ref=e62]:
+                - link [ref=e63] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_1030/
+                  - img "Karlštejn Castle, Czech Republic" [ref=e64]
+              - definition [ref=e65]: Karlštejn Castle, Czech Republic
+            - button "Open image in full-screen." [ref=e66]:
+              - term [ref=e67]:
+                - link [ref=e68] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_2694/
+                  - img "Vernazza from the Trail Above, Cinque Terre, Italy" [ref=e69]
+              - definition [ref=e70]: Vernazza from the Trail Above, Cinque Terre, Italy
+            - button "Open image in full-screen." [ref=e71]:
+              - term [ref=e72]:
+                - link [ref=e73] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_3707/
+                  - img "Jiřiho y Poděbrad Metro Station, Prague, Czech Republic" [ref=e74]
+              - definition [ref=e75]: JZP (Jiřiho y Poděbrad) Metro Station, Prague, Czech Republic
+            - button "Open image in full-screen." [ref=e76]:
+              - term [ref=e77]:
+                - link [ref=e78] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_5601/
+                  - img "Mostar's Ottoman Bridge, Mostar, Bosnia-Hercogovina" [ref=e79]
+              - definition [ref=e80]: Stari Most over the Neretva, Mostar, Bosnia-Hercogovina
+            - button "Open image in full-screen." [ref=e81]:
+              - term [ref=e82]:
+                - link [ref=e83] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_2987/
+                  - img "Cape Blanco Lighthouse, Oregon" [ref=e84]
+              - definition [ref=e85]: Cape Blanco Lighthouse, Oregon
+            - button "Open image in full-screen." [ref=e86]:
+              - term [ref=e87]:
+                - link [ref=e88] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/sanfranciscomarch2014-16/
+                  - img "Golden Gate Bridge at Night, San Francisco, CA" [ref=e89]
+              - definition [ref=e90]: Golden Gate Bridge at Night, San Francisco, CA
+            - button "Open image in full-screen." [ref=e91]:
+              - term [ref=e92]:
+                - link [ref=e93] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_7878/
+                  - img "Winter from Top of the Old Clock Tower, Old Town Square (Staroměstské Naměsti), Prague" [ref=e94]
+              - definition [ref=e95]: Winter from Top of the Old Clock Tower, Old Town Square (Staroměstské Naměsti), Prague
+            - button "Open image in full-screen." [ref=e96]:
+              - term [ref=e97]:
+                - link [ref=e98] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_1798/
+                  - img "Cherry Trees in Waterfront Park, Portland Oregon" [ref=e99]
+              - definition [ref=e100]: Cherry Blossoms in Waterfront Park, Portland Oregon
+            - button "Open image in full-screen." [ref=e101]:
+              - term [ref=e102]:
+                - link [ref=e103] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/20090506-img_5471/
+              - definition [ref=e105]: Boat in Trogir Bay, Croatia
+            - button "Open image in full-screen." [ref=e106]:
+              - term [ref=e107]:
+                - link [ref=e108] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/20081219-img_4381/
+                  - img "Behind Týnská at Dusk, Prague" [ref=e109]
+              - definition [ref=e110]: Týnská Church from Behind at Dusk, Prague
+            - button "Open image in full-screen." [ref=e111]:
+              - term [ref=e112]:
+                - link [ref=e113] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_9962/
+                  - img "Anasazi Ruins, Arch Canyon, Utah" [ref=e114]
+              - definition [ref=e115]: Anasazi Ruins, Arch Canyon, Utah
+          - paragraph [ref=e116]
+          - paragraph [ref=e119]:
+            - link "Subscribe for Updates on New Photos" [ref=e120] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/contact-me/
+          - generic [ref=e123]:
+            - heading "Share with your friends" [level=3] [ref=e124]
+            - list [ref=e126]:
+              - listitem [ref=e127]:
+                - link "Share on Facebook (Opens in new window)" [ref=e128] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/places/?share=facebook&nb=1
+                  - text:  Facebook
+              - listitem [ref=e129]:
+                - link "Share on X (Opens in new window)" [ref=e130] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/places/?share=twitter&nb=1
+                  - text:  X
+              - listitem [ref=e131]:
+                - link "Share on LinkedIn (Opens in new window)" [ref=e132] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/places/?share=linkedin&nb=1
+                  - text:  LinkedIn
+              - listitem [ref=e133]:
+                - link "Email a link to a friend (Opens in new window)" [ref=e134] [cursor=pointer]:
+                  - /url: mailto:?subject=%5BShared%20Post%5D%20Places&body=https%3A%2F%2Fpaulgrandjeanphotography.com%2Fplaces%2F&share=email&nb=1
+                  - text:  Email
+              - listitem
+    - contentinfo [ref=e136]:
+      - generic [ref=e137]:
+        - link "Blog at WordPress.com." [ref=e138] [cursor=pointer]:
+          - /url: https://wordpress.com/?ref=footer_blog
+        - link "Do Not Sell or Share My Personal Information" [ref=e139] [cursor=pointer]:
+          - /url: https://wordpress.com/advertising-program-optout/
+  - region "Site actions" [ref=e140]:
+    - list [ref=e142]:
+      - listitem [ref=e143]:
+        - button "More options" [ref=e144] [cursor=pointer]
+  - generic [ref=e156]:
+    - generic [ref=e157]:
+      - generic [ref=e158]:
+        - group "15 / 15" [ref=e159]
+        - group "1 / 15" [ref=e162]
+        - group "2 / 15" [ref=e165]
+        - group "3 / 15" [ref=e168]
+        - group "4 / 15" [ref=e170]
+        - group "5 / 15" [ref=e172]
+        - group "6 / 15" [ref=e174]
+        - group "7 / 15" [ref=e176]
+        - group "8 / 15" [ref=e178]
+        - group "9 / 15" [ref=e180]
+        - group "10 / 15" [ref=e182]
+        - group "11 / 15" [ref=e184]
+        - group "12 / 15" [ref=e186]
+        - group "13 / 15" [ref=e188]
+        - group "14 / 15" [ref=e190]
+      - button "Previous slide" [ref=e192] [cursor=pointer]
+      - button "Next slide" [active] [ref=e193] [cursor=pointer]
+    - generic [ref=e194] [cursor=pointer]
+    - generic [ref=e199]:
+      - generic [ref=e200]: 2 / 15
+      - paragraph [ref=e231] [cursor=pointer]: Spiš Castle, Slovakia
+      - generic [ref=e205]:
+        - link "Toggle photo metadata visibility" [ref=e206] [cursor=pointer]:
+          - /url: "#"
+        - link "Toggle photo comments visibility" [ref=e211] [cursor=pointer]:
+          - /url: "#"

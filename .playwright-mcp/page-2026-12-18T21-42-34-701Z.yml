@@ -1,0 +1,92 @@
+- generic [ref=f198e1]:
+  - generic [ref=f198e2]:
+    - banner [ref=f198e4]:
+      - generic [ref=f198e5]:
+        - link [ref=f198e6] [cursor=pointer]:
+          - /url: https://paulgrandjeanphotography.com/
+          - img "Candle in a German Pub, Jonsdorf, Germany" [ref=f198e7]
+        - heading [level=1] [ref=f198e8]:
+          - link "Paul Grandjean Photography" [ref=f198e9] [cursor=pointer]:
+            - /url: https://paulgrandjeanphotography.com/
+        - heading "Travel, Nature, and Still Life Photography" [level=2] [ref=f198e10]
+      - navigation [ref=f198e11]:
+        - heading "Menu" [level=1] [ref=f198e12]
+        - link "Skip to content" [ref=f198e14] [cursor=pointer]:
+          - /url: "#content"
+        - list [ref=f198e16]:
+          - listitem [ref=f198e17]:
+            - link "Home" [ref=f198e18] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/
+          - listitem [ref=f198e19]:
+            - link "Places" [ref=f198e20] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/places/
+          - listitem [ref=f198e21]:
+            - link "People" [ref=f198e22] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/people/
+          - listitem [ref=f198e23]:
+            - link "Nature" [ref=f198e24] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/nature/
+          - listitem [ref=f198e25]:
+            - link "Things" [ref=f198e26] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/things/
+          - listitem [ref=f198e27]:
+            - link "Subscribe" [ref=f198e28] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/contact-me/
+          - listitem [ref=f198e29]:
+            - link "About Me" [ref=f198e30] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/about-2/
+    - main [ref=f198e33]:
+      - article [ref=f198e35]:
+        - heading "About Me" [level=1] [ref=f198e37]
+        - generic [ref=f198e38]:
+          - paragraph [ref=f198e39]: Through my travels I am continuously amazed at how beautiful the world can be.
+          - paragraph [ref=f198e40]:
+            - img "cropped-img_0214.jpg" [ref=f198e41]
+          - paragraph [ref=f198e42]: I enjoy sharing my photos with others, especially when I know a particular photo has helped someone connect with a place from their past experiences or future dreams. The goal of my fine art photography is to help you to experience what it would be like to be there yourself. And, if you have been there, to help you to relive the memory.
+          - paragraph [ref=f198e43]: While taking road trips, hiking, and camping around the Western United States, I began using photography to capture more than simply lthe memories, but also the feelings I experienced in these amazing places. More recently, I lived in Europe, then Utah, before returning to the Pacific Northwest. Each time I had my camera, and each time I found new opportunities for learning what makes a good picture. Many of the images on this site are from those travels, along with some taken more recently along the US West Coast closer to my home in Portland, Oregon.
+          - paragraph [ref=f198e44]: Thank-you for viewing my images. I hope you have found one or two that inspire you.
+          - paragraph [ref=f198e45]: Paul Grandjean 503-939-1512 (+1 from outside U.S.) pgrandjephoto@gmail.com
+          - paragraph [ref=f198e46]:
+            - link "Subscribe for Updates on New Photos" [ref=f198e47] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/contact-me/
+          - generic [ref=f198e52]:
+            - heading "Share with your friends" [level=3] [ref=f198e53]
+            - list [ref=f198e55]:
+              - listitem [ref=f198e56]:
+                - link "Share on Facebook (Opens in new window)" [ref=f198e57] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/about-2/?share=facebook&nb=1
+                  - text:  Facebook
+              - listitem [ref=f198e58]:
+                - link "Share on X (Opens in new window)" [ref=f198e59] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/about-2/?share=twitter&nb=1
+                  - text:  X
+              - listitem [ref=f198e60]:
+                - link "Share on LinkedIn (Opens in new window)" [ref=f198e61] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/about-2/?share=linkedin&nb=1
+                  - text:  LinkedIn
+              - listitem [ref=f198e62]:
+                - link "Email a link to a friend (Opens in new window)" [ref=f198e63] [cursor=pointer]:
+                  - /url: mailto:?subject=%5BShared%20Post%5D%20About%20Me&body=https%3A%2F%2Fpaulgrandjeanphotography.com%2Fabout-2%2F&share=email&nb=1
+                  - text:  Email
+              - listitem
+    - contentinfo [ref=f198e65]:
+      - generic [ref=f198e66]:
+        - link "Blog at WordPress.com." [ref=f198e67] [cursor=pointer]:
+          - /url: https://wordpress.com/?ref=footer_blog
+        - link "Do Not Sell or Share My Personal Information" [ref=f198e68] [cursor=pointer]:
+          - /url: https://wordpress.com/advertising-program-optout/
+  - region "Site actions" [ref=f198e69]:
+    - list [ref=f198e71]:
+      - listitem [ref=f198e72]:
+        - button "More options" [expanded] [active] [ref=f198e73] [cursor=pointer]
+        - menu "Site options" [ref=f198e79]:
+          - group [ref=f198e80]:
+            - menuitem "Paul Grandjean Photography" [ref=f198e81] [cursor=pointer]
+          - group [ref=f198e83]:
+            - menuitem "Copy shortlink" [ref=f198e84] [cursor=pointer]
+          - group [ref=f198e89]:
+            - menuitem "Manage subscriptions" [ref=f198e90] [cursor=pointer]
+            - menuitem "Sign up" [ref=f198e92] [cursor=pointer]
+            - menuitem "Log in" [ref=f198e94] [cursor=pointer]
+          - group [ref=f198e96]:
+            - menuitem "Report this content" [ref=f198e97] [cursor=pointer]

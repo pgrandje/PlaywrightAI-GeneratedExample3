@@ -1,0 +1,122 @@
+- generic [active] [ref=f183e1]:
+  - generic [ref=f183e2]:
+    - banner [ref=f183e4]:
+      - generic [ref=f183e5]:
+        - link [ref=f183e6] [cursor=pointer]:
+          - /url: https://paulgrandjeanphotography.com/
+          - img "Candle in a German Pub, Jonsdorf, Germany" [ref=f183e7]
+        - heading [level=1] [ref=f183e8]:
+          - link "Paul Grandjean Photography" [ref=f183e9] [cursor=pointer]:
+            - /url: https://paulgrandjeanphotography.com/
+        - heading "Travel, Nature, and Still Life Photography" [level=2] [ref=f183e10]
+      - navigation [ref=f183e11]:
+        - heading "Menu" [level=1] [ref=f183e12]
+        - link "Skip to content" [ref=f183e14] [cursor=pointer]:
+          - /url: "#content"
+        - list [ref=f183e16]:
+          - listitem [ref=f183e17]:
+            - link "Home" [ref=f183e18] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/
+          - listitem [ref=f183e19]:
+            - link "Places" [ref=f183e20] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/places/
+          - listitem [ref=f183e21]:
+            - link "People" [ref=f183e22] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/people/
+          - listitem [ref=f183e23]:
+            - link "Nature" [ref=f183e24] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/nature/
+          - listitem [ref=f183e25]:
+            - link "Things" [ref=f183e26] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/things/
+          - listitem [ref=f183e27]:
+            - link "Subscribe" [ref=f183e28] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/contact-me/
+          - listitem [ref=f183e29]:
+            - link "About Me" [ref=f183e30] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/about-2/
+    - main [ref=f183e33]:
+      - article [ref=f183e35]:
+        - heading "Things" [level=1] [ref=f183e37]
+        - generic [ref=f183e38]:
+          - generic [ref=f183e39]:
+            - button "Open image in full-screen." [ref=f183e40]:
+              - term [ref=f183e41]:
+                - link [ref=f183e42] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_2782/
+                  - img "Lemons, Cinque Terre, Italy" [ref=f183e43]
+              - definition [ref=f183e44]: Lemons, Cinque Terre, Italy
+            - button "Open image in full-screen." [ref=f183e45]:
+              - term [ref=f183e46]:
+                - link [ref=f183e47] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_5902/
+                  - img "Accordion in a Cafe Window, Lake Bled, Slovenia" [ref=f183e48]
+              - definition [ref=f183e49]: Accordion in a Cafe Window, Lake Bled, Slovenia
+            - button "Open image in full-screen." [ref=f183e50]:
+              - term [ref=f183e51]:
+                - link [ref=f183e52] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_2150/
+                  - img "Tea Served, Prahatice, Czech Republic" [ref=f183e53]
+              - definition [ref=f183e54]: Tea Served, Prahatice, Czech Republic
+            - button "Open image in full-screen." [ref=f183e55]:
+              - term [ref=f183e56]:
+                - link [ref=f183e57] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_5103/
+                  - img "Espresso on an Old Table, Mělnik, Czech Republic" [ref=f183e58]
+              - definition [ref=f183e59]: Espresso on an Old Table, Mělnik, Czech Republic
+            - button "Open image in full-screen." [ref=f183e60]:
+              - term [ref=f183e61]:
+                - link [ref=f183e62] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_4597/
+                  - img "Candle in a German Pub, Jonsdorf, Germany" [ref=f183e63]
+              - definition [ref=f183e64]: Candle in a German Pub, Jonsdorf, Germany
+            - button "Open image in full-screen." [ref=f183e65]:
+              - term [ref=f183e66]:
+                - link [ref=f183e67] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_3447/
+                  - img "Ashtray and Sugar, Prague, Czech Republic" [ref=f183e68]
+              - definition [ref=f183e69]: Ashtray and Sugar, Prague, Czech Republic
+          - paragraph [ref=f183e70]
+          - iframe [ref=f183e74]:
+            - link "image No Life Slaves Here Discover why true freedom means no one’s life should ever be owned or denied its growth. Explore the truth" [ref=f187e3] [cursor=pointer]:
+              - /url: https://tracking-api-usw1.smartadserver.com/click?imgid=42754949&insid=13504599&pgid=1572546&fmtid=110354&uid=5387288990546490765&uii=7957206196350942991&acd=1797630136501&transactionid=NDI3NTQ5NDk6NzMwZjg5MzAtMDk1Yi00NWE2LTg5MDUtMmJlNTQ3MzE4Njg0&tmstp=1797630136&tgt=max_width%3d728%3bmax_height%3d250%3bbrand_safety%3d1%3bwp_blog_id%3d87092205%3blanguage%3den%3biab_category%3diab8%3b%24dt%3d1t%3b%24dma%3d820%3b%24hc&systgt=%24qc%3d0%3b%24ql%3dUnknown%3b%24qpc%3d97203%3b%24qpc%3d97*%3b%24qpc%3d972*%3b%24qpc%3d9720*%3b%24qpc%3d97203*%3b%24qt%3d152_1528_34340t%3b%24dma%3d820%3b%24qo%3d6%3b%24b%3d16999%3b%24o%3d11100%3b%24wpc%3d7900%2c8128%2c8260%2c8197%2c8644%2c8129%2c8142%2c8646%2c8130%2c8259%2c8643%2c7983%2c8261%2c8258%2c8645%2c74033%2c76744%2c39980%2c76884%2c39572%2c40264%2c76886%2c76885%2c39975%2c39573%2c4657%2c4406%2c4642%2c4945%2c5073%2c5068%2c18407%2c74925%2c75663%2c75750%2c75796%2c75812%2c75817%2c75827%2c75969%2c32133%2c11465%2c11185%2c11547%2c68168%2c21514%2c21471&envtype=0&imptype=2&gdpr=0&pgDomain=https%3a%2f%2fpaulgrandjeanphotography.com%2fthings%2f&cappid=5387288990546490765&ctsrcid=87092205&scriptid=98690&opid=4b94aebd-d4c5-4656-a6d8-f37bc918e8d2&opdt=1797630136501&bldv=26629&srcfn=diff&reqid=f6c73003-4c6a-4a4a-ab10-759cdf469611&reqdt=1797630136501&oppid=4b94aebd-d4c5-4656-a6d8-f37bc918e8d2&eqs=be65d61f667ba54850606b7aa92417a396b7a4a0&go=https%3a%2f%2fgodsdaygodsway.org%2f2026%2f12%2f18%2fno-life-slaves-no-matter-what%2f%3futm_source%3dblaze%26utm_id%3d202995%26utm_medium%3dpaid%26utm_campaign%3dcampaign_202995%26utm_content%3dad_423984_creative_431123%26wpb_id%3d42754949_NDI3NTQ5NDk6NzMwZjg5MzAtMDk1Yi00NWE2LTg5MDUtMmJlNTQ3MzE4Njg0%26wpb_advertiser%3d1029998867cc18b078faf8c6b9c1e081
+              - img "image" [ref=f187e5]
+              - generic [ref=f187e6]:
+                - generic [ref=f187e7]:
+                  - heading "No Life Slaves Here" [level=1] [ref=f187e8]
+                  - heading "Discover why true freedom means no one’s life should ever be owned or denied its growth." [level=3] [ref=f187e9]
+                - generic [ref=f187e10]: Explore the truth
+          - paragraph [ref=f183e75]:
+            - link "Subscribe for Updates on New Photos" [ref=f183e76] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/contact-me/
+          - generic [ref=f183e79]:
+            - heading "Share with your friends" [level=3] [ref=f183e80]
+            - list [ref=f183e82]:
+              - listitem [ref=f183e83]:
+                - link "Share on Facebook (Opens in new window)" [ref=f183e84] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/things/?share=facebook&nb=1
+                  - text:  Facebook
+              - listitem [ref=f183e85]:
+                - link "Share on X (Opens in new window)" [ref=f183e86] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/things/?share=twitter&nb=1
+                  - text:  X
+              - listitem [ref=f183e87]:
+                - link "Share on LinkedIn (Opens in new window)" [ref=f183e88] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/things/?share=linkedin&nb=1
+                  - text:  LinkedIn
+              - listitem [ref=f183e89]:
+                - link "Email a link to a friend (Opens in new window)" [ref=f183e90] [cursor=pointer]:
+                  - /url: mailto:?subject=%5BShared%20Post%5D%20Things&body=https%3A%2F%2Fpaulgrandjeanphotography.com%2Fthings%2F&share=email&nb=1
+                  - text:  Email
+              - listitem
+    - contentinfo [ref=f183e92]:
+      - generic [ref=f183e93]:
+        - link "Blog at WordPress.com." [ref=f183e94] [cursor=pointer]:
+          - /url: https://wordpress.com/?ref=footer_blog
+        - link "Do Not Sell or Share My Personal Information" [ref=f183e95] [cursor=pointer]:
+          - /url: https://wordpress.com/advertising-program-optout/
+  - region "Site actions" [ref=f183e96]:
+    - list [ref=f183e98]:
+      - listitem [ref=f183e99]:
+        - button "More options" [ref=f183e100] [cursor=pointer]
+  - generic [ref=f183e104] [cursor=pointer]

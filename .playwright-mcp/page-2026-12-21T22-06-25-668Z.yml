@@ -1,0 +1,103 @@
+- generic [active] [ref=f90e1]:
+  - generic [ref=f90e2]:
+    - banner [ref=f90e4]:
+      - generic [ref=f90e5]:
+        - link [ref=f90e6] [cursor=pointer]:
+          - /url: https://paulgrandjeanphotography.com/
+          - img "Candle in a German Pub, Jonsdorf, Germany" [ref=f90e7]
+        - heading [level=1] [ref=f90e8]:
+          - link "Paul Grandjean Photography" [ref=f90e9] [cursor=pointer]:
+            - /url: https://paulgrandjeanphotography.com/
+        - heading "Travel, Nature, and Still Life Photography" [level=2] [ref=f90e10]
+      - navigation [ref=f90e11]:
+        - heading "Menu" [level=1] [ref=f90e12] [cursor=pointer]
+        - link "Skip to content" [ref=f90e14] [cursor=pointer]:
+          - /url: "#content"
+    - main [ref=f90e17]:
+      - article [ref=f90e19]:
+        - heading "People" [level=1] [ref=f90e21]
+        - generic [ref=f90e22]:
+          - paragraph [ref=f90e23]
+          - generic:
+            - button "Open image in full-screen." [ref=f90e24]:
+              - term [ref=f90e25]:
+                - link [ref=f90e26] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_6546/
+                  - img "Conversation at the Castle Cafe, Prague" [ref=f90e27]
+              - definition [ref=f90e28]: Conversation at the Castle Cafe, Prague
+            - button "Open image in full-screen." [ref=f90e29]:
+              - term [ref=f90e30]:
+                - link [ref=f90e31] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_6410/
+                  - img "Beggar Woman and Tourists, Budapest, Hungary" [ref=f90e32]
+              - definition [ref=f90e33]: Tourists and a Beggar Woman, Budapest, Hungary
+            - button "Open image in full-screen." [ref=f90e34]:
+              - term [ref=f90e35]:
+                - link [ref=f90e36] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_9385/
+                  - img "Color Festival, American Fork, Utah" [ref=f90e37]
+              - definition [ref=f90e38]: Color Festival, American Fork, Utah
+            - button "Open image in full-screen." [ref=f90e39]:
+              - term [ref=f90e40]:
+                - link [ref=f90e41] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_1956/
+                  - img "Sharing a Walk, Vienna" [ref=f90e42]
+              - definition [ref=f90e43]: Sharing a Walk, Vienna
+            - button "Open image in full-screen." [ref=f90e44]:
+              - term [ref=f90e45]:
+                - link [ref=f90e46] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/mother-daughter-meyrick-park/
+                  - img "Mother and Daughter on a Morning Walk, Bournemouth, England" [ref=f90e47]
+              - definition [ref=f90e48]: Mother and Daughter Morning Walk, Bournemouth, England
+            - button "Open image in full-screen." [ref=f90e49]:
+              - term [ref=f90e50]:
+                - link [ref=f90e51] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_2811/
+                  - img "Fishermen of Riomaggiore, Cinque Terre, Italy" [ref=f90e52]
+              - definition [ref=f90e53]: Fishermen of Riomaggiore, Cinque Terre, Italy
+            - button "Open image in full-screen." [ref=f90e54]:
+              - term [ref=f90e55]:
+                - link [ref=f90e56] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_2044-bw/
+                  - img "Charles Bridge Early Morning Street Scene, Prague" [ref=f90e57]
+              - definition [ref=f90e58]: Charles Bridge Morning, Prague, Czech Republic
+            - button "Open image in full-screen." [ref=f90e59]:
+              - term [ref=f90e60]:
+                - link [ref=f90e61] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_5852/
+                  - img "Celebrating with a Flare" [ref=f90e62]
+              - definition [ref=f90e63]: Celebrating with Flare, Rijeka, Croatia
+          - paragraph [ref=f90e64]
+          - paragraph [ref=f90e67]:
+            - link "Subscribe for Updates on New Photos" [ref=f90e68] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/contact-me/
+          - generic [ref=f90e71]:
+            - heading "Share with your friends" [level=3] [ref=f90e72]
+            - list [ref=f90e74]:
+              - listitem [ref=f90e75]:
+                - link "Share on Facebook (Opens in new window)" [ref=f90e76] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/people/?share=facebook&nb=1
+                  - text:  Facebook
+              - listitem [ref=f90e77]:
+                - link "Share on X (Opens in new window)" [ref=f90e78] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/people/?share=twitter&nb=1
+                  - text:  X
+              - listitem [ref=f90e79]:
+                - link "Share on LinkedIn (Opens in new window)" [ref=f90e80] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/people/?share=linkedin&nb=1
+                  - text:  LinkedIn
+              - listitem [ref=f90e81]:
+                - link "Email a link to a friend (Opens in new window)" [ref=f90e82] [cursor=pointer]:
+                  - /url: mailto:?subject=%5BShared%20Post%5D%20People&body=https%3A%2F%2Fpaulgrandjeanphotography.com%2Fpeople%2F&share=email&nb=1
+                  - text:  Email
+              - listitem
+    - contentinfo [ref=f90e84]:
+      - generic [ref=f90e85]:
+        - link "Blog at WordPress.com." [ref=f90e86] [cursor=pointer]:
+          - /url: https://wordpress.com/?ref=footer_blog
+        - link "Do Not Sell or Share My Personal Information" [ref=f90e87] [cursor=pointer]:
+          - /url: https://wordpress.com/advertising-program-optout/
+  - region "Site actions" [ref=f90e88]:
+    - list [ref=f90e90]:
+      - listitem [ref=f90e91]:
+        - button "More options" [ref=f90e92] [cursor=pointer]

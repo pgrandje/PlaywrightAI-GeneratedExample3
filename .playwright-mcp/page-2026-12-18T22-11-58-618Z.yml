@@ -1,0 +1,141 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - link [ref=e6] [cursor=pointer]:
+          - /url: https://paulgrandjeanphotography.com/
+          - img "Candle in a German Pub, Jonsdorf, Germany" [ref=e7]
+        - heading [level=1] [ref=e8]:
+          - link "Paul Grandjean Photography" [ref=e9] [cursor=pointer]:
+            - /url: https://paulgrandjeanphotography.com/
+        - heading "Travel, Nature, and Still Life Photography" [level=2] [ref=e10]
+      - navigation [ref=e11]:
+        - heading "Menu" [level=1] [ref=e12]
+        - link "Skip to content" [ref=e14] [cursor=pointer]:
+          - /url: "#content"
+        - list [ref=e16]:
+          - listitem [ref=e17]:
+            - link "Home" [ref=e18] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/
+          - listitem [ref=e19]:
+            - link "Places" [ref=e20] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/places/
+          - listitem [ref=e21]:
+            - link "People" [ref=e22] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/people/
+          - listitem [ref=e23]:
+            - link "Nature" [ref=e24] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/nature/
+          - listitem [ref=e25]:
+            - link "Things" [ref=e26] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/things/
+          - listitem [ref=e27]:
+            - link "Subscribe" [ref=e28] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/contact-me/
+          - listitem [ref=e29]:
+            - link "About Me" [ref=e30] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/about-2/
+    - main [ref=e33]:
+      - article [ref=e35]:
+        - heading "Things" [level=1] [ref=e37]
+        - generic [ref=e38]:
+          - generic [ref=e39]:
+            - button "Open image in full-screen." [ref=e40]:
+              - term [ref=e41]:
+                - link [active] [ref=e42] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_2782/
+                  - img "Lemons, Cinque Terre, Italy" [ref=e43]
+              - definition [ref=e44]: Lemons, Cinque Terre, Italy
+            - button "Open image in full-screen." [ref=e45]:
+              - term [ref=e46]:
+                - link [ref=e47] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_5902/
+                  - img "Accordion in a Cafe Window, Lake Bled, Slovenia" [ref=e48]
+              - definition [ref=e49]: Accordion in a Cafe Window, Lake Bled, Slovenia
+            - button "Open image in full-screen." [ref=e50]:
+              - term [ref=e51]:
+                - link [ref=e52] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_2150/
+                  - img "Tea Served, Prahatice, Czech Republic" [ref=e53]
+              - definition [ref=e54]: Tea Served, Prahatice, Czech Republic
+            - button "Open image in full-screen." [ref=e55]:
+              - term [ref=e56]:
+                - link [ref=e57] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_5103/
+                  - img "Espresso on an Old Table, Mělnik, Czech Republic" [ref=e58]
+              - definition [ref=e59]: Espresso on an Old Table, Mělnik, Czech Republic
+            - button "Open image in full-screen." [ref=e60]:
+              - term [ref=e61]:
+                - link [ref=e62] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_4597/
+                  - img "Candle in a German Pub, Jonsdorf, Germany" [ref=e63]
+              - definition [ref=e64]: Candle in a German Pub, Jonsdorf, Germany
+            - button "Open image in full-screen." [ref=e65]:
+              - term [ref=e66]:
+                - link [ref=e67] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_3447/
+                  - img "Ashtray and Sugar, Prague, Czech Republic" [ref=e68]
+              - definition [ref=e69]: Ashtray and Sugar, Prague, Czech Republic
+          - paragraph [ref=e70]
+          - iframe [ref=e74]:
+            - link "image Why AI Shoppers Delay Buying AI tools drive 91% more US holiday site clicks, yet actual AI purchases remain under 1%. What’s holding agents back? Explore the insights" [ref=f4e3] [cursor=pointer]:
+              - /url: https://tracking-api-usw1.smartadserver.com/click?imgid=42739457&insid=13498684&pgid=1572546&fmtid=110354&uid=6to4zpey1797631900505&uii=3680524643018182227&acd=1797631900728&transactionid=NDI3Mzk0NTc6ZmM1MDRmZjQtMTQ3OC00Nzg4LTkyOWUtYWQwY2JjMzVhYjdm&tmstp=1797631900&tgt=language%3den%3bmax_width%3d728%3bmax_height%3d250%3bbrand_safety%3d1%3bwp_blog_id%3d87092205%3biab_category%3diab8%3b%24dt%3d1t%3b%24dma%3d820%3b%24hc&systgt=%24qc%3d0%3b%24ql%3dUnknown%3b%24qpc%3d97203%3b%24qpc%3d97*%3b%24qpc%3d972*%3b%24qpc%3d9720*%3b%24qpc%3d97203*%3b%24qt%3d152_1528_34340t%3b%24dma%3d820%3b%24qo%3d6%3b%24b%3d16999%3b%24o%3d11100%3b%24wpc%3d7900%2c8128%2c8260%2c8197%2c8644%2c8129%2c8142%2c8646%2c8130%2c8259%2c8643%2c7983%2c8261%2c8258%2c8645%2c74033%2c76744%2c39980%2c76884%2c39572%2c40264%2c76886%2c76885%2c39975%2c39573%2c4657%2c4406%2c4642%2c4945%2c5073%2c5068%2c18407%2c74925%2c75663%2c75750%2c75796%2c75812%2c75817%2c75827%2c75969%2c32133%2c11465%2c11185%2c11547%2c68168%2c21514%2c21471&envtype=0&imptype=2&gdpr=0&pgDomain=https%3a%2f%2fpaulgrandjeanphotography.com%2fthings%2f&cappid=-118655327&ctsrcid=87092205&scriptid=98690&opid=76ac9bc1-11bc-4a44-a5ff-89b0f57aa488&opdt=1797631900727&bldv=26629&srcfn=diff&reqid=2cbdb162-fa94-4152-97b3-4ea82fafd723&reqdt=1797631900727&oppid=76ac9bc1-11bc-4a44-a5ff-89b0f57aa488&eqs=165e88a452aeeeb8307e4b73cce4ebf76d202848&go=https%3a%2f%2fbusinessnews.com.my%2fai-shopping-agents-us-uk-retail-2026%2f%3futm_source%3dblaze%26utm_id%3d202746%26utm_medium%3dpaid%26utm_campaign%3dcampaign_202746%26utm_content%3dad_423282_creative_430483%26wpb_id%3d42739457_NDI3Mzk0NTc6ZmM1MDRmZjQtMTQ3OC00Nzg4LTkyOWUtYWQwY2JjMzVhYjdm%26wpb_advertiser%3d719105b46f29189a451af93e3eb228c4
+              - img "image" [ref=f4e5]
+              - generic [ref=f4e6]:
+                - generic [ref=f4e7]:
+                  - heading "Why AI Shoppers Delay Buying" [level=1] [ref=f4e8]
+                  - heading "AI tools drive 91% more US holiday site clicks, yet actual AI purchases remain under 1%. What’s holding agents back?" [level=3] [ref=f4e9]
+                - generic [ref=f4e10]: Explore the insights
+          - paragraph [ref=e75]:
+            - link "Subscribe for Updates on New Photos" [ref=e76] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/contact-me/
+          - generic [ref=e79]:
+            - heading "Share with your friends" [level=3] [ref=e80]
+            - list [ref=e82]:
+              - listitem [ref=e83]:
+                - link "Share on Facebook (Opens in new window)" [ref=e84] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/things/?share=facebook&nb=1
+                  - text:  Facebook
+              - listitem [ref=e85]:
+                - link "Share on X (Opens in new window)" [ref=e86] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/things/?share=twitter&nb=1
+                  - text:  X
+              - listitem [ref=e87]:
+                - link "Share on LinkedIn (Opens in new window)" [ref=e88] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/things/?share=linkedin&nb=1
+                  - text:  LinkedIn
+              - listitem [ref=e89]:
+                - link "Email a link to a friend (Opens in new window)" [ref=e90] [cursor=pointer]:
+                  - /url: mailto:?subject=%5BShared%20Post%5D%20Things&body=https%3A%2F%2Fpaulgrandjeanphotography.com%2Fthings%2F&share=email&nb=1
+                  - text:  Email
+              - listitem
+    - contentinfo [ref=e92]:
+      - generic [ref=e93]:
+        - link "Blog at WordPress.com." [ref=e94] [cursor=pointer]:
+          - /url: https://wordpress.com/?ref=footer_blog
+        - link "Do Not Sell or Share My Personal Information" [ref=e95] [cursor=pointer]:
+          - /url: https://wordpress.com/advertising-program-optout/
+  - region "Site actions" [ref=e96]:
+    - list [ref=e98]:
+      - listitem [ref=e99]:
+        - button "More options" [ref=e100] [cursor=pointer]
+  - generic [ref=e112]:
+    - generic [ref=e113]:
+      - generic [ref=e114]:
+        - group "6 / 6" [ref=e115]
+        - group "1 / 6" [ref=e118]
+        - group "2 / 6" [ref=e121]
+        - group "3 / 6" [ref=e124]
+        - group "4 / 6" [ref=e126]
+        - group "5 / 6" [ref=e128]
+      - button "Previous slide" [ref=e130] [cursor=pointer]
+      - button "Next slide" [ref=e131] [cursor=pointer]
+    - generic [ref=e132] [cursor=pointer]
+    - generic [ref=e137]:
+      - generic [ref=e138]: 1 / 6
+      - paragraph [ref=e142] [cursor=pointer]: Lemons, Cinque Terre, Italy
+      - generic [ref=e143]:
+        - link "Toggle photo metadata visibility" [ref=e144] [cursor=pointer]:
+          - /url: "#"
+        - link "Toggle photo comments visibility" [ref=e149] [cursor=pointer]:
+          - /url: "#"

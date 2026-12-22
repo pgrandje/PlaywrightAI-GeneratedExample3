@@ -1,0 +1,94 @@
+- generic [active] [ref=f135e1]:
+  - generic [ref=f135e2]:
+    - banner [ref=f135e4]:
+      - generic [ref=f135e5]:
+        - link [ref=f135e6] [cursor=pointer]:
+          - /url: https://paulgrandjeanphotography.com/
+          - img "Candle in a German Pub, Jonsdorf, Germany" [ref=f135e7]
+        - heading [level=1] [ref=f135e8]:
+          - link "Paul Grandjean Photography" [ref=f135e9] [cursor=pointer]:
+            - /url: https://paulgrandjeanphotography.com/
+        - heading "Travel, Nature, and Still Life Photography" [level=2] [ref=f135e10]
+      - navigation [ref=f135e11]:
+        - heading "Menu" [level=1] [ref=f135e12]
+        - link "Skip to content" [ref=f135e14] [cursor=pointer]:
+          - /url: "#content"
+        - list [ref=f135e16]:
+          - listitem [ref=f135e17]:
+            - link "Home" [ref=f135e18] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/
+          - listitem [ref=f135e19]:
+            - link "Places" [ref=f135e20] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/places/
+          - listitem [ref=f135e21]:
+            - link "People" [ref=f135e22] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/people/
+          - listitem [ref=f135e23]:
+            - link "Nature" [ref=f135e24] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/nature/
+          - listitem [ref=f135e25]:
+            - link "Things" [ref=f135e26] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/things/
+          - listitem [ref=f135e27]:
+            - link "Subscribe" [ref=f135e28] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/contact-me/
+          - listitem [ref=f135e29]:
+            - link "About Me" [ref=f135e30] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/about-2/
+    - main [ref=f135e33]:
+      - article [ref=f135e35]:
+        - heading "Subscribe" [level=1] [ref=f135e37]
+        - generic [ref=f135e38]:
+          - paragraph [ref=f135e39]:
+            - text: Sign up for the mailing list if you’d like to hear about new photos when I upload them. I will also use this list to notify of price changes and new options for prints.
+            - emphasis [ref=f135e40]: I will not spam you and the emails will not be frequent
+            - text: . This is simply to keep you informed of news related to my images.
+          - paragraph [ref=f135e41]: I also welcome your ideas and tips for future photography projects. Feel free to enter these in the comments field.
+          - paragraph [ref=f135e42]: Thanks for your support.
+          - paragraph [ref=f135e43]: "Subscribe:"
+          - form "Subscribe" [ref=f135e45]:
+            - generic [ref=f135e46]:
+              - generic [ref=f135e47]: Name(required)
+              - textbox "Name" [ref=f135e48]
+            - generic [ref=f135e53]:
+              - generic [ref=f135e54]: Email(required)
+              - textbox "Email" [ref=f135e55]
+            - generic [ref=f135e60]:
+              - generic [ref=f135e61]: Comment(required)
+              - textbox "Comment" [ref=f135e62]
+            - paragraph
+            - button "Submit" [ref=f135e67] [cursor=pointer]
+            - paragraph
+          - paragraph [ref=f135e68]
+          - paragraph
+          - generic [ref=f135e73]:
+            - heading "Share with your friends" [level=3] [ref=f135e74]
+            - list [ref=f135e76]:
+              - listitem [ref=f135e77]:
+                - link "Share on Facebook (Opens in new window)" [ref=f135e78] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/contact-me/?share=facebook&nb=1
+                  - text:  Facebook
+              - listitem [ref=f135e79]:
+                - link "Share on X (Opens in new window)" [ref=f135e80] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/contact-me/?share=twitter&nb=1
+                  - text:  X
+              - listitem [ref=f135e81]:
+                - link "Share on LinkedIn (Opens in new window)" [ref=f135e82] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/contact-me/?share=linkedin&nb=1
+                  - text:  LinkedIn
+              - listitem [ref=f135e83]:
+                - link "Email a link to a friend (Opens in new window)" [ref=f135e84] [cursor=pointer]:
+                  - /url: mailto:?subject=%5BShared%20Post%5D%20Subscribe&body=https%3A%2F%2Fpaulgrandjeanphotography.com%2Fcontact-me%2F&share=email&nb=1
+                  - text:  Email
+              - listitem
+    - contentinfo [ref=f135e86]:
+      - generic [ref=f135e87]:
+        - link "Blog at WordPress.com." [ref=f135e88] [cursor=pointer]:
+          - /url: https://wordpress.com/?ref=footer_blog
+        - link "Do Not Sell or Share My Personal Information" [ref=f135e89] [cursor=pointer]:
+          - /url: https://wordpress.com/advertising-program-optout/
+  - region "Site actions" [ref=f135e90]:
+    - list [ref=f135e92]:
+      - listitem [ref=f135e93]:
+        - button "More options" [ref=f135e94] [cursor=pointer]
+  - generic [ref=f135e98] [cursor=pointer]

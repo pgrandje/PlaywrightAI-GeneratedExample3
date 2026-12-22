@@ -1,0 +1,83 @@
+- generic [active] [ref=f86e1]:
+  - generic [ref=f86e2]:
+    - banner [ref=f86e4]:
+      - generic [ref=f86e5]:
+        - link [ref=f86e6] [cursor=pointer]:
+          - /url: https://paulgrandjeanphotography.com/
+          - img "Candle in a German Pub, Jonsdorf, Germany" [ref=f86e7]
+        - heading [level=1] [ref=f86e8]:
+          - link "Paul Grandjean Photography" [ref=f86e9] [cursor=pointer]:
+            - /url: https://paulgrandjeanphotography.com/
+        - heading "Travel, Nature, and Still Life Photography" [level=2] [ref=f86e10]
+      - navigation [ref=f86e11]:
+        - heading "Menu" [level=1] [ref=f86e12]
+        - link "Skip to content" [ref=f86e14] [cursor=pointer]:
+          - /url: "#content"
+        - list [ref=f86e16]:
+          - listitem [ref=f86e17]:
+            - link "Home" [ref=f86e18] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/
+          - listitem [ref=f86e19]:
+            - link "Places" [ref=f86e20] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/places/
+          - listitem [ref=f86e21]:
+            - link "People" [ref=f86e22] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/people/
+          - listitem [ref=f86e23]:
+            - link "Nature" [ref=f86e24] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/nature/
+          - listitem [ref=f86e25]:
+            - link "Things" [ref=f86e26] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/things/
+          - listitem [ref=f86e27]:
+            - link "Subscribe" [ref=f86e28] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/contact-me/
+          - listitem [ref=f86e29]:
+            - link "About Me" [ref=f86e30] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/about-2/
+    - main [ref=f86e33]:
+      - article [ref=f86e35]:
+        - heading "Home" [level=1] [ref=f86e37]
+        - generic [ref=f86e38]:
+          - generic [ref=f86e39]:
+            - generic [ref=f86e40]:
+              - button "Open image in full-screen." [ref=f86e42]:
+                - link [ref=f86e43] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/nature/20090918-img_7424/#main
+                  - img "Stormy Matterhorn" [ref=f86e44]
+              - generic [ref=f86e45]:
+                - button "Open image in full-screen." [ref=f86e46]:
+                  - link [ref=f86e47] [cursor=pointer]:
+                    - /url: https://paulgrandjeanphotography.com/nature/img_2301/#main
+                    - img "Red Fox, Teton National Park, Wyoming" [ref=f86e48]
+                - button "Open image in full-screen." [ref=f86e49]:
+                  - link [ref=f86e50] [cursor=pointer]:
+                    - /url: https://paulgrandjeanphotography.com/mother-daughter-meyrick-park/
+                    - img "Mother and Daughter on a Morning Walk, Bournemouth, England" [ref=f86e51]
+            - generic [ref=f86e52]:
+              - button "Open image in full-screen." [ref=f86e54]:
+                - link [ref=f86e55] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/20080523-img_2802/
+                  - img "The Fishing Boats of Riomaggiore, Cinque Terre, Italy" [ref=f86e56]
+              - button "Open image in full-screen." [ref=f86e58]:
+                - link [ref=f86e59] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_5902/
+                  - img "Accordion in a Cafe Window, Lake Bled, Slovenia" [ref=f86e60]
+            - button "Open image in full-screen." [ref=f86e63]:
+              - link [ref=f86e64] [cursor=pointer]:
+                - /url: https://paulgrandjeanphotography.com/nature/20090503-img_5324/#main
+                - img "Green Pool Waterfall, Plitvice Lakes National Park, Croatia" [ref=f86e65]
+          - paragraph [ref=f86e66]:
+            - link "Subscribe for Updates on New Photos" [ref=f86e67] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/contact-me/
+    - contentinfo [ref=f86e69]:
+      - generic [ref=f86e70]:
+        - link "Blog at WordPress.com." [ref=f86e71] [cursor=pointer]:
+          - /url: https://wordpress.com/?ref=footer_blog
+        - link "Do Not Sell or Share My Personal Information" [ref=f86e72] [cursor=pointer]:
+          - /url: https://wordpress.com/advertising-program-optout/
+  - region "Site actions" [ref=f86e73]:
+    - list [ref=f86e75]:
+      - listitem [ref=f86e76]:
+        - button "More options" [ref=f86e77] [cursor=pointer]
+  - generic [ref=f86e81] [cursor=pointer]

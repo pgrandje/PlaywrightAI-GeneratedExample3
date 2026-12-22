@@ -1,0 +1,189 @@
+- generic [active] [ref=f118e1]:
+  - generic [ref=f118e2]:
+    - banner [ref=f118e4]:
+      - generic [ref=f118e5]:
+        - link [ref=f118e6] [cursor=pointer]:
+          - /url: https://paulgrandjeanphotography.com/
+          - img "Candle in a German Pub, Jonsdorf, Germany" [ref=f118e7]
+        - heading [level=1] [ref=f118e8]:
+          - link "Paul Grandjean Photography" [ref=f118e9] [cursor=pointer]:
+            - /url: https://paulgrandjeanphotography.com/
+        - heading "Travel, Nature, and Still Life Photography" [level=2] [ref=f118e10]
+      - navigation [ref=f118e11]:
+        - heading "Menu" [level=1] [ref=f118e12]
+        - link "Skip to content" [ref=f118e14] [cursor=pointer]:
+          - /url: "#content"
+        - list [ref=f118e16]:
+          - listitem [ref=f118e17]:
+            - link "Home" [ref=f118e18] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/
+          - listitem [ref=f118e19]:
+            - link "Places" [ref=f118e20] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/places/
+          - listitem [ref=f118e21]:
+            - link "People" [ref=f118e22] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/people/
+          - listitem [ref=f118e23]:
+            - link "Nature" [ref=f118e24] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/nature/
+          - listitem [ref=f118e25]:
+            - link "Things" [ref=f118e26] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/things/
+          - listitem [ref=f118e27]:
+            - link "Subscribe" [ref=f118e28] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/contact-me/
+          - listitem [ref=f118e29]:
+            - link "About Me" [ref=f118e30] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/about-2/
+    - main [ref=f118e33]:
+      - article [ref=f118e35]:
+        - heading "Nature" [level=1] [ref=f118e37]
+        - generic [ref=f118e38]:
+          - generic:
+            - button "Open image in full-screen." [ref=f118e39]:
+              - term [ref=f118e40]:
+                - link [ref=f118e41] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/nature/img_0214/#main
+                  - img "Lightning Over the Great Salt Lake, Antelope Island, Utah" [ref=f118e42]
+              - definition [ref=f118e43]: Summer Lightning and the Great Salt Lake, Antelope Island, Utah
+            - button "Open image in full-screen." [ref=f118e44]:
+              - term [ref=f118e45]:
+                - link [ref=f118e46] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/nature/img_2318/#main
+                  - img "Tetons from Ansel Adam's Point, Grand Teton National Park, Wyoming" [ref=f118e47]
+              - definition [ref=f118e48]: Ansel Adam’s Point, Grand Teton National Park, Wyoming
+            - button "Open image in full-screen." [ref=f118e49]:
+              - term [ref=f118e50]:
+                - link [ref=f118e51] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/nature/img_2265/#main
+                  - img "Early Morning Tetons, Teton National Park, Wyoming" [ref=f118e52]
+              - definition [ref=f118e53]: Early Morning Tetons, Teton National Park, Wyoming
+            - button "Open image in full-screen." [ref=f118e54]:
+              - term [ref=f118e55]:
+                - link [ref=f118e56] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/nature/img_6241/#main
+                  - img "Clouds Over the Austrian Alps, Halstatt, Austria" [ref=f118e57]
+              - definition [ref=f118e58]: Clouds over the Alps, Halstatt, Austria
+            - button "Open image in full-screen." [ref=f118e59]:
+              - term [ref=f118e60]:
+                - link [ref=f118e61] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/nature/img_8248/#main
+              - definition [ref=f118e63]: Tropical Stream, Kauai, Hawaii
+            - button "Open image in full-screen." [ref=f118e64]:
+              - term [ref=f118e65]:
+                - link [ref=f118e66] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/nature/img_1495/#main
+                  - img "Roosevelt Elk at Gold Beach, Redwood National Park, California" [ref=f118e67]
+              - definition [ref=f118e68]: Roosevelt Elk at Gold Beach, Redwood National Park, California
+            - button "Open image in full-screen." [ref=f118e69]:
+              - term [ref=f118e70]:
+                - link [ref=f118e71] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/nature/20090918-img_7424/#main
+                  - img "Stormy Matterhorn" [ref=f118e72]
+              - definition [ref=f118e73]: Stormy Matterhorn, Zermatt, Switzerland
+            - button "Open image in full-screen." [ref=f118e74]:
+              - term [ref=f118e75]:
+                - link [ref=f118e76] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/nature/20090918-img_7396/#main
+                  - img "Morning Matterhorn, Zermatt, Switzerland" [ref=f118e77]
+              - definition [ref=f118e78]: Morning Matterhorn, Zermatt, Switzerland
+            - button "Open image in full-screen." [ref=f118e79]:
+              - term [ref=f118e80]:
+                - link [ref=f118e81] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/nature/img_1939/#main
+                  - img "Last Sunlight, Bryce Canyon National Park, Utah" [ref=f118e82]
+              - definition [ref=f118e83]: Last Sunlight, Bryce Canyon National Park, Utah
+            - button "Open image in full-screen." [ref=f118e84]:
+              - term [ref=f118e85]:
+                - link [ref=f118e86] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/nature/img_1442/#main
+                  - img "Coast Redwood at Prairie Creek, Redwood National Park, California" [ref=f118e87]
+              - definition [ref=f118e88]: Redwood at Prairie Creek, Redwood National Park, California
+            - button "Open image in full-screen." [ref=f118e89]:
+              - term [ref=f118e90]:
+                - link [ref=f118e91] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_8981-panorama-2/
+                  - img "Crater Lake, Oregon" [ref=f118e92]
+              - definition [ref=f118e93]: Crater Lake, Oregon
+            - button "Open image in full-screen." [ref=f118e94]:
+              - term [ref=f118e95]:
+                - link [ref=f118e96] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/nature/img_4312/#main
+                  - img "Fall Colors in West Bohemia, Czech Republic" [ref=f118e97]
+              - definition [ref=f118e98]: Fall Colors in Bohemia, Czech Republic
+            - button "Open image in full-screen." [ref=f118e99]:
+              - term [ref=f118e100]:
+                - link [ref=f118e101] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/nature/img_2301/#main
+                  - img "Red Fox, Teton National Park, Wyoming" [ref=f118e102]
+              - definition [ref=f118e103]: Red Fox, Teton National Park, Wyoming
+            - button "Open image in full-screen." [ref=f118e104]:
+              - term [ref=f118e105]:
+                - link [ref=f118e106] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/nature/img_3061/#main
+                  - img "Barred Owl, Mt Hood, Oregon" [ref=f118e107]
+              - definition [ref=f118e108]: Barred Owl, Mt Hood, Oregon
+            - button "Open image in full-screen." [ref=f118e109]:
+              - term [ref=f118e110]:
+                - link [ref=f118e111] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/nature/img_2210/#main
+                  - img "Green Spring above Yellowstone Lake, Yellowstone, Wyoming" [ref=f118e112]
+              - definition [ref=f118e113]: Green Spring and Yellowstone Lake, Yellowstone, Wyoming
+            - button "Open image in full-screen." [ref=f118e114]:
+              - term [ref=f118e115]:
+                - link [ref=f118e116] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/img_5324/
+                  - img "Green Pool Falls, Plitvice Lakes National Park, Croatia" [ref=f118e117]
+              - definition [ref=f118e118]: Green Pool Waterfall, Plitvice Lakes National Park, Croatia
+            - button "Open image in full-screen." [ref=f118e119]:
+              - term [ref=f118e120]:
+                - link [ref=f118e121] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/nature/img_1762/#main
+                  - img "Stormy Day at Ecola, Ecola State Park, Oregon" [ref=f118e122]
+              - definition [ref=f118e123]: Stormy Day at Ecola, Ecola State Park, Oregon
+            - button "Open image in full-screen." [ref=f118e124]:
+              - term [ref=f118e125]:
+                - link [ref=f118e126] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/nature/img_0322/#main
+                  - img "Bonneville Salt Flats, Utah" [ref=f118e127]
+              - definition [ref=f118e128]: Bonneville Salt Flats, Utah
+            - button "Open image in full-screen." [ref=f118e129]:
+              - term [ref=f118e130]:
+                - link [ref=f118e131] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/nature/img_1142/#main
+                  - img "Haystack Rock, Olympic National Park, Washington" [ref=f118e132]
+              - definition [ref=f118e133]: Haystack Rock, Olympic National Park, Washington
+          - paragraph [ref=f118e134]:
+            - link "Subscribe for Updates on New Photos" [ref=f118e135] [cursor=pointer]:
+              - /url: https://paulgrandjeanphotography.com/contact-me/
+          - generic [ref=f118e140]:
+            - heading "Share with your friends" [level=3] [ref=f118e141]
+            - list [ref=f118e143]:
+              - listitem [ref=f118e144]:
+                - link "Share on Facebook (Opens in new window)" [ref=f118e145] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/nature/?share=facebook&nb=1
+                  - text:  Facebook
+              - listitem [ref=f118e146]:
+                - link "Share on X (Opens in new window)" [ref=f118e147] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/nature/?share=twitter&nb=1
+                  - text:  X
+              - listitem [ref=f118e148]:
+                - link "Share on LinkedIn (Opens in new window)" [ref=f118e149] [cursor=pointer]:
+                  - /url: https://paulgrandjeanphotography.com/nature/?share=linkedin&nb=1
+                  - text:  LinkedIn
+              - listitem [ref=f118e150]:
+                - link "Email a link to a friend (Opens in new window)" [ref=f118e151] [cursor=pointer]:
+                  - /url: mailto:?subject=%5BShared%20Post%5D%20Nature&body=https%3A%2F%2Fpaulgrandjeanphotography.com%2Fnature%2F&share=email&nb=1
+                  - text:  Email
+              - listitem
+    - contentinfo [ref=f118e153]:
+      - generic [ref=f118e154]:
+        - link "Blog at WordPress.com." [ref=f118e155] [cursor=pointer]:
+          - /url: https://wordpress.com/?ref=footer_blog
+        - link "Do Not Sell or Share My Personal Information" [ref=f118e156] [cursor=pointer]:
+          - /url: https://wordpress.com/advertising-program-optout/
+  - region "Site actions" [ref=f118e157]:
+    - list [ref=f118e159]:
+      - listitem [ref=f118e160]:
+        - button "More options" [ref=f118e161] [cursor=pointer]
+  - generic [ref=f118e165] [cursor=pointer]
